@@ -34,9 +34,9 @@ Les dépôts publics ici sont soit des travaux réalisés en cours, soit des pro
  
 Mes projets principaux sont versionnés sur mon propre serveur Git (Forgejo auto-hébergé) et ne sont pas publics.
  
-- **GoSortir** – application mobile
-- **MonEspacePro** – SaaS de cartes de fidélité dématérialisées pour les commerces de proximité
-- **CodeBzh** – site et outils de mon activité de développement web pour les artisans et TPE bretonnes
+- **[GoSortir](https://gosortir.fr/)** – application mobile
+- **[MonEspacePro](https://monespacepro.eu/)** – SaaS de cartes de fidélité dématérialisées pour les commerces de proximité
+- **[CodeBzh](https://codebzh.fr/)** – site et outils de mon activité de développement web pour les artisans et TPE bretonnes
 ## Contact
  
 - Portfolio : [tony-averty.dev](https://www.tony-averty.dev/)
