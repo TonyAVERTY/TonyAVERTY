@@ -1,47 +1,43 @@
-# 👋 Bienvenue sur mon GitHub !
-
-### 🧑‍💻 À propos de moi  
-Je m'appelle **Tony Averty**, un développeur en cours de formation passionné par l'informatique et le développement web.  
-
-🎓 Voici mon parcours :  
-- Diplômé du **brevet des collèges mention bien**.  
-- Actuellement en terminale **BAC Pro Réseaux Informatiques et Systèmes Communicants (RISC)**, que je terminerai en 2025.  
-
----
-
-### 🌟 Ce que j'aime faire  
-💻 **Développement web** :  
-- Création de sites web modernes avec **HTML** et **CSS**.  
-- Exploration des possibilités avec **PHP** (en cours d'apprentissage).  
-
-🤖 **Développement de bots Discord** :  
-- Développement de bots fonctionnels et dynamiques avec **Node.js** et **Discord.js**.  
-
----
-
-### 🎯 Pourquoi suis-je sur GitHub ?  
-J'ai créé ce compte pour :  
-- Partager mes projets et mes connaissances.  
-- Apprendre et collaborer avec la communauté.  
-
-✨ Bien que je n'héberge pas encore de projets ici, je travaille activement au sein de mon association **StuHost**.
-
----
-
-### 🔧 Mes compétences  
-| **Langages**      | **Niveau**              |  
-|-----------------------------|-------------------------|  
-| **HTML, CSS**               | Maîtrisé 🟢             |  
-| **PHP**                     | En cours d'apprentissage 🟡 |  
-| **Node.js (Discord.js)**    | Intermédiaire 🟢        |  
-| **Python**                  | À apprendre prochainement 🔵 |  
-
----
-
-### 🕒 Mon quotidien  
-Quand je ne suis pas en cours, je consacre presque tout mon **temps libre** au développement. Mon ambition : devenir un **développeur polyvalent** et contribuer à des projets innovants.  
-
----
-
-### 🌐 Mon portfolio  
-📂 Découvrez mon portfolio ici :  [**tony-averty.dev**](https://www.tony-averty.dev/)
+# Tony Averty
+ 
+Développeur web basé à Rennes, en BTS SIO option SLAM en alternance.
+ 
+## Parcours
+ 
+- **BTS SIO – option SLAM** (Solutions Logicielles et Applications Métiers), en alternance
+- Technicien support chez **Gesteos**, éditeur de logiciels SaaS
+## Compétences
+ 
+| Domaine | Technologies |
+|---|---|
+| Web | PHP, HTML, CSS, JavaScript |
+| Back-end | Node.js |
+| Données | SQL, Python |
+| Serveur | Linux, Nginx, Varnish, PHP-FPM, Docker |
+ 
+## Contenu de ce GitHub
+ 
+Les dépôts publics ici sont soit des travaux réalisés en cours, soit des projets personnels.
+ 
+### Travaux de cours
+ 
+- [EvalSIO](https://github.com/TonyAVERTY/EvalSIO) – évaluation SMDSI (PHP)
+- [WebSite_for_Aftec](https://github.com/TonyAVERTY/WebSite_for_Aftec) – site web réalisé en cours (HTML)
+- [Python](https://github.com/TonyAVERTY/Python) – exercices et programmes Python
+### Projets personnels
+ 
+- [HACKACADEMY](https://github.com/TonyAVERTY/HACKACADEMY) – plateforme web d'apprentissage du hacking éthique
+- [ProtectBzhiOS](https://github.com/TonyAVERTY/ProtectBzhiOS) – application mobile de SecureBzh (TypeScript)
+- [Connecteur_Ionos_Claude](https://github.com/TonyAVERTY/Connecteur_Ionos_Claude) – connecteur pour brancher une adresse mail IONOS à Claude
+- [PleinSud](https://github.com/TonyAVERTY/PleinSud) – jeu vidéo (Godot / GDScript)
+## Projets hébergés sur mon serveur Git
+ 
+Mes projets principaux sont versionnés sur mon propre serveur Git (Forgejo auto-hébergé) et ne sont pas publics.
+ 
+- **GoSortir** – application mobile
+- **MonEspacePro** – SaaS de cartes de fidélité dématérialisées pour les commerces de proximité
+- **CodeBzh** – site et outils de mon activité de développement web pour les artisans et TPE bretonnes
+## Contact
+ 
+- Portfolio : [tony-averty.dev](https://www.tony-averty.dev/)
+- E-mail : [contact@tony-averty.dev](mailto:contact@tony-averty.dev)
